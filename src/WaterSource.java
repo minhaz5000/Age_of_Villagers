@@ -1,0 +1,1 @@
+public interface WaterSource extends VillageComponent {}
